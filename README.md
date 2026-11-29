@@ -116,9 +116,13 @@
 <br/>
 
 <!-- GitHub Stats (LeetCode Stats Removed) -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lavanya-Sundarapu08&show_icons=true&theme=radical&hide_border=true" width="70%" alt="GitHub Stats" />
-</div>
+<table width="100%" border="0">
+  <tr>
+    <td width="100%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=Lavanya-Sundarapu08&show_icons=true&theme=radical&count_private=true&hide_border=true" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
