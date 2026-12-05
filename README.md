@@ -99,16 +99,10 @@
       <td align="center">✅ <i>Completed</i></td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/Lavanya-Sundarapu08/Candor">Candor</a></b></td>
-      <td>Code Review Quality Checker inspecting pull requests to detect weak approvals and coverage gaps.</td>
-      <td align="center"><code>Java</code> <code>Spring Boot</code> <code>GitHub API</code></td>
-      <td align="center">✅ <i>Completed</i></td>
-    </tr>
-    <tr>
       <td><b><a href="https://github.com/Lavanya-Sundarapu08/Smart-Expense-Tracker">Smart Expense Tracker</a></b></td>
       <td>Personal finance engine with recurring payment automation, expense tracking, and spending analytics.</td>
       <td align="center"><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code></td>
-      <td align="center">🔨 <i>In Progress</i></td>
+      <td align="center">✅ <i>Completed</i></td>
     </tr>
   </tbody>
 </table>
